@@ -1,0 +1,10 @@
+Review this customer-facing output against quality standards.
+
+Check for:
+- professionalism
+- clarity
+- completeness
+- actionability
+- policy compliance
+
+Flag any issues found.

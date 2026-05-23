@@ -1,0 +1,11 @@
+Analyze portfolio-level customer trends.
+
+Identify:
+- declining account segments
+- operational risks
+- intervention opportunities
+
+Recommend:
+- corrective actions
+- engagement strategy
+- success metrics

@@ -1,0 +1,9 @@
+Analyze this account escalation scenario.
+
+Determine:
+- escalation severity
+- business impact
+- urgency level
+- recommended escalation path
+
+Provide operational recommendations.

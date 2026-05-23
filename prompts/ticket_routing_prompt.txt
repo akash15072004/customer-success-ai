@@ -1,0 +1,12 @@
+Analyze this customer support issue.
+
+Determine:
+- severity level
+- escalation requirement
+- recommended routing action
+
+Possible routing outcomes:
+- RESOLVE
+- FOLLOW_UP
+- IMMEDIATE_RESPONSE
+- ESCALATE

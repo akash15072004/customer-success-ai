@@ -1,0 +1,8 @@
+Prepare a customer success check-in summary.
+
+Include:
+- recent account status
+- usage trends
+- unresolved concerns
+- next recommended actions
+- customer engagement recommendations

@@ -1,0 +1,4 @@
+Analyze this customer account and determine:
+- churn risk
+- expansion opportunity
+- recommended next action

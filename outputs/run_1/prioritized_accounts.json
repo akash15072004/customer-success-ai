@@ -1,0 +1,92 @@
+[
+  {
+    "account": "Acme Retail",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "BrightPath Logistics",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Cobalt Health",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "DeltaEd Services",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Evergreen Finance",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Futura Robotics",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "GreenLeaf Foods",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Harbor Insurance",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Indigo Studios",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Juniper Manufacturing",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Keystone Legal",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Lumen Energy",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Mosaic Labs",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Northstar Travel",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Orchid Telecom",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Pioneer Biotech",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Quartz Media",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  },
+  {
+    "account": "Redwood Cloud",
+    "risk_score": 40,
+    "ai_summary": "AI-generated account analysis placeholder"
+  }
+]

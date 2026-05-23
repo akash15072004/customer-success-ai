@@ -1,0 +1,62 @@
+[
+  {
+    "ticket_id": "T001",
+    "severity": "high",
+    "route": "IMMEDIATE_RESPONSE"
+  },
+  {
+    "ticket_id": "T002",
+    "severity": "high",
+    "route": "IMMEDIATE_RESPONSE"
+  },
+  {
+    "ticket_id": "T003",
+    "severity": "medium",
+    "route": "FOLLOW_UP"
+  },
+  {
+    "ticket_id": "T004",
+    "severity": "medium",
+    "route": "FOLLOW_UP"
+  },
+  {
+    "ticket_id": "T005",
+    "severity": "low",
+    "route": "RESOLVE"
+  },
+  {
+    "ticket_id": "T006",
+    "severity": "high",
+    "route": "IMMEDIATE_RESPONSE"
+  },
+  {
+    "ticket_id": "T007",
+    "severity": "high",
+    "route": "IMMEDIATE_RESPONSE"
+  },
+  {
+    "ticket_id": "T008",
+    "severity": "medium",
+    "route": "FOLLOW_UP"
+  },
+  {
+    "ticket_id": "T009",
+    "severity": "medium",
+    "route": "FOLLOW_UP"
+  },
+  {
+    "ticket_id": "T010",
+    "severity": "medium",
+    "route": "FOLLOW_UP"
+  },
+  {
+    "ticket_id": "T011",
+    "severity": "low",
+    "route": "RESOLVE"
+  },
+  {
+    "ticket_id": "T012",
+    "severity": "low",
+    "route": "RESOLVE"
+  }
+]
